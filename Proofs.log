@@ -1,0 +1,14 @@
+Diagonal.second_order :
+  ∃ C,
+    0 ≤ C ∧
+      ∀ (q : ℕ), 2 ≤ q → |↑(K q q) - ↑q - target q| ≤ C ∧ ∀ (n : ℕ), 2 ≤ n → n < q → target q / E - C ≤ ↑(K q n) - ↑q
+Diagonal.K_upper (q : ℕ) (hq : 2 ≤ q) : ↑(K q q) - ↑q ≤ target q + 6
+Diagonal.K_lower (q : ℕ) (hq : 2 ≤ q) : target q - diagonalLoss ≤ ↑(K q q) - ↑q
+Diagonal.K_shortened (q n : ℕ) (hn : 2 ≤ n) (hlt : n < q) : target q / E - loss (L ↑(10 ^ 44) / 4) / E ≤ ↑(K q n) - ↑q
+Diagonal.strict_coefficient : 12326 / 10000 < 1 / E
+'Diagonal.second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.K_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.K_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.K_shortened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.strict_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
